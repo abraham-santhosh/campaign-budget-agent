@@ -1,0 +1,12 @@
+.venv/
+.models/
+starter/
+dataset/
+__pycache__/
+*.pyc
+sample_predictions.csv
+sample_eval/
+log.txt
+chat_transcript.zip
+agent-trace.zip
+.env
